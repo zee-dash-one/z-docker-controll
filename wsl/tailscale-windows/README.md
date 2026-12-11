@@ -37,17 +37,9 @@ curl.exe --socks5 127.0.0.1:1055 https://zlab.mandrill-court.ts.net
 
 Opcional: `9router-serve` ou `mausbot-serve` no mesmo domínio. Use `--socks5-hostname` se o curl local não resolver MagicDNS.
 
-## Opera GX (só a tailnet)
+## Navegador
 
-O Opera GX avalia o script pelo Windows, e esse leitor ignora `SOCKS5`. Por isso o script devolve o proxy HTTP `127.0.0.1:1056` (o mesmo container resolve o nome). `ProxyEnable` continua `0`. O resto do tráfego fica `DIRECT`.
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\git\zapf\tailnet\scripts\tailnet-pac.ps1
-```
-
-Feche o Opera GX por completo (ícone perto do relógio, Sair) e abra de novo.
-
-Para desfazer: apague `AutoConfigURL` e a tarefa `ZLab-TailnetPac`.
+Use o Edge dedicado pelo `HomeLab.cmd` do repositório `z-server-01` (`scripts/windows/Tutorial-HomeLab.md`). O proxy global do Windows (PAC) foi retirado: com o WSL parado ele deixa o navegador habitual sem abrir nada.
 
 ## Parar
 

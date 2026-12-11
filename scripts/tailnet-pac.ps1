@@ -14,7 +14,11 @@ $ErrorActionPreference = "Stop"
 $Port = 18080
 $PacUrl = "http://127.0.0.1:$Port/v2.pac"
 $TaskName = "ZLab-TailnetPac"
-$PacFile = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot "..\wsl\tailscale-windows\tailnet.pac"))
+# Pasta plana (C:\git\zapf\tailnet\tailnet.pac, scripts ao lado) ou layout do repo.
+$PacFile = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot "..\tailnet.pac"))
+if (-not (Test-Path $PacFile)) {
+    $PacFile = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot "..\wsl\tailscale-windows\tailnet.pac"))
+}
 
 if (-not (Test-Path $PacFile)) {
     Write-Host "Nao achei $PacFile"

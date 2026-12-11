@@ -4,7 +4,7 @@
 
 $ErrorActionPreference = "Stop"
 $Distro = "Ubuntu-24.04"
-$Compose = "/mnt/c/git/zapf/router-ctrl/wsl/tailscale-windows/docker-compose.yml"
+$Compose = "/mnt/c/git/zapf/tailnet/docker-compose.yml"
 
 $dockerUp = $false
 for ($i = 0; $i -lt 5; $i++) {

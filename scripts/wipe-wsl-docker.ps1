@@ -1,6 +1,6 @@
 # Limpa o Docker do WSL Ubuntu-24.04: todos os containers e volumes nomeados.
 # Pede admin para o portproxy e para o arquivo hosts.
-# Nao remove imagens. Nao apaga C:\GIT\ZAPFCOORP\tailscale-9router.
+# Nao remove imagens. Nao apaga C:\git\zapf\tailscale-9router.
 # Nao executa nada no z-server-01. PowerShell 5: sem &&.
 # Depois desta limpeza o plano e um unico container: Tailscale, para o Windows
 # usar a tailnet sem o app (NetExtender). Este script nao cria esse container.

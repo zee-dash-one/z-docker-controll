@@ -26,7 +26,7 @@ No PowerShell 5, a partir desta pasta (ou com caminho absoluto):
 Copy-Item .env.example .env
 # edite .env e cole TS_AUTHKEY=...
 
-wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/GIT/ZAPFCOORP/router-ctrl/wsl/tailscale-windows && docker compose up -d'
+wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/git/zapf/router-ctrl/wsl/tailscale-windows && docker compose up -d'
 ```
 
 ## Testar (Windows)
@@ -42,7 +42,7 @@ Opcional: `9router-serve` ou `mausbot-serve` no mesmo domínio. Use `--socks5-ho
 O Opera GX avalia o script pelo Windows, e esse leitor ignora `SOCKS5`. Por isso o script devolve o proxy HTTP `127.0.0.1:1056` (o mesmo container resolve o nome). `ProxyEnable` continua `0`. O resto do tráfego fica `DIRECT`.
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\GIT\ZAPFCOORP\router-ctrl\scripts\tailnet-pac.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File C:\git\zapf\router-ctrl\scripts\tailnet-pac.ps1
 ```
 
 Feche o Opera GX por completo (ícone perto do relógio, Sair) e abra de novo.
@@ -52,7 +52,7 @@ Para desfazer: apague `AutoConfigURL` e a tarefa `ZLab-TailnetPac`.
 ## Parar
 
 ```powershell
-wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/GIT/ZAPFCOORP/router-ctrl/wsl/tailscale-windows && docker compose down'
+wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/git/zapf/router-ctrl/wsl/tailscale-windows && docker compose down'
 ```
 
 O volume `nbpitang-wsl-tailscale-state` guarda o estado do nó.

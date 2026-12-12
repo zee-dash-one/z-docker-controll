@@ -1,4 +1,17 @@
+---
+id: z-lab.flicker-and-daily-backup
+title: "Plano: anti-flicker + backup diário + status na tray"
+summary: "Status: aguardando confirmação para implementar Overview: Eliminar o piscar da UI atualizando cards in-place no poll; backup automático diário com sobrescrita do slot auto/; backups manuais"
+kind: reference
+tags: [z-lab, flicker, and, daily, backup]
+status: stable
+updated: 2026-10-01
+parent: z-lab
+---
+
 # Plano: anti-flicker + backup diário + status na tray
+
+## Contexto
 
 **Status:** aguardando confirmação para implementar  
 **Overview:** Eliminar o piscar da UI atualizando cards in-place no poll; backup automático diário com sobrescrita do slot `auto/`; backups manuais nomeados; e status atual visível na bandeja sob cada serviço (9Router / OmniRoute).
@@ -12,7 +25,7 @@
 - **Horário padrão:** `03:00` local; configurável em `settings.backupDailyTime` (`HH:mm`). Se `backupFolder` estiver vazio, o job **não roda** (aviso discreto uma vez).
 - **Tray:** abaixo do nome de cada serviço enabled (no mínimo 9Router e OmniRoute), uma **linha de status** não clicável, atualizada ao abrir o menu.
 
-## 1. Anti-flicker ([MainForm.cs](src/ZLab/MainForm.cs))
+## 1. Anti-flicker (`src/ZLab/MainForm.cs`)
 
 **Problema:** `OnSnapshot` / `RefreshStatusesAsync` / `RequestRefresh` chamam `RebuildUi()` → `Controls.Clear()` + recria cards.
 
@@ -34,7 +47,7 @@ flowchart LR
   rebuild --> apply
 ```
 
-## 2. Status na tray ([TrayApp.cs](src/ZLab/TrayApp.cs))
+## 2. Status na tray (`src/ZLab/TrayApp.cs`)
 
 **Hoje:** `RebuildMenu()` cria submenu só com o `DisplayName` e ações (Iniciar/Parar/…), sem status.
 
@@ -78,7 +91,7 @@ Sob `settings.backupFolder`:
 
 ### Settings (JSON)
 
-Em `settings` + seed em [config/services.default.json](config/services.default.json):
+Em `settings` + seed em `config/services.default.json`:
 
 - `backupDailyEnabled`: `true`
 - `backupDailyTime`: `"03:00"`
@@ -99,8 +112,8 @@ Em `settings` + seed em [config/services.default.json](config/services.default.j
 
 ## 4. Docs
 
-- Atualizar [docs/SPEC-ZLAB.md](docs/SPEC-ZLAB.md) §6.5 (agendamento) e §7.2 (tray com status sob o nome).
-- Atualizar [.docs/specs/backup-data.spec.md](.docs/specs/backup-data.spec.md) e tray/status specs.
+- Atualizar `docs/SPEC-ZLAB.md` §6.5 (agendamento) e §7.2 (tray com status sob o nome).
+- Atualizar [backup-data.spec.md](../specs/backup-data.spec.md) e tray/status specs.
 - Nota anti-flicker em tech-debt ou ui-ux.
 
 ## 5. Testes + publish

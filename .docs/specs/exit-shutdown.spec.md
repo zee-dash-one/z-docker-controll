@@ -1,4 +1,17 @@
+---
+id: z-lab.exit-shutdown.spec
+title: "Spec: exit-shutdown"
+summary: "Slug: exit-shutdown Title: Leave the server running; confirm power buttons Priority: Must Sources: FR-PWR-02 ·"
+kind: reference
+tags: [z-lab, exit, shutdown, spec]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Spec: exit-shutdown
+
+## Contexto
 
 **Slug:** `exit-shutdown`  
 **Title:** Leave the server running; confirm power buttons  

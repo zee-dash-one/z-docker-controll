@@ -1,4 +1,17 @@
+---
+id: z-lab.lan-expose.spec
+title: "Spec: lan-expose"
+summary: "Slug: lan-expose Title: LAN URLs on the server; no portproxy Priority: Must for the two open buttons; portproxy retired Sources:"
+kind: reference
+tags: [z-lab, lan, expose, spec]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Spec: lan-expose
+
+## Contexto
 
 **Slug:** `lan-expose`  
 **Title:** LAN URLs on the server; no portproxy  

@@ -1,4 +1,17 @@
+---
+id: z-lab.todo
+title: "Z-Lab 2.0 — Todo"
+summary: "Authority: docs/SPEC-ZLAB.md Debt and open questions:"
+kind: reference
+tags: [z-lab, todo]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Z-Lab 2.0 — Todo
+
+## Contexto
 
 **Authority:** [`docs/SPEC-ZLAB.md`](../docs/SPEC-ZLAB.md)  
 **Debt and open questions:** [tech-debt.md](tech-debt.md)

@@ -1,4 +1,17 @@
+---
+id: z-lab.docker-ops.spec
+title: "Spec: docker-ops"
+summary: "Slug: docker-ops Title: Closed Compose commands on z-server-01 over SSH Priority: Must Depends on: catalog-store Sources: SPEC-ZLAB 2.0 · FR-OPS-01–04 ·"
+kind: reference
+tags: [z-lab, docker, ops, spec]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Spec: docker-ops
+
+## Contexto
 
 **Slug:** `docker-ops`  
 **Title:** Closed Compose commands on z-server-01 over SSH  

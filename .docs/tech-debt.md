@@ -1,4 +1,17 @@
+---
+id: z-lab.tech-debt
+title: "Z-Lab — Débito e dúvidas"
+summary: "A suíte dotnet test ZLab.sln -c Release no SDK do WSL passou (109 testes), inclusive a igualdade entre FormatSudoersDocument e z-server-01/zlab/sudoers-zlab-monitor."
+kind: reference
+tags: [z-lab, tech, debt]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Z-Lab — Débito e dúvidas
+
+## Contexto
 
 A suíte `dotnet test ZLab.sln -c Release` no SDK do WSL passou (109 testes), inclusive a igualdade entre `FormatSudoersDocument` e `z-server-01/zlab/sudoers-zlab-monitor`. O projeto WinForms compilou. O painel não foi clicado contra o servidor.
 

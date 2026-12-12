@@ -52,6 +52,7 @@ Não edita o Compose, não apaga volume e não mexe em outro projeto Docker do s
 - Produto: [docs/SPEC-ZLAB.md](docs/SPEC-ZLAB.md) (2.0)
 - Desenvolvimento: [.docs/](.docs/) (`requirements`, `technologies`, `ui-ux`, `todo`, `tech-debt`, `specs/`)
 - Plano: [.docs/plans/zlab-no-z-server-01.md](.docs/plans/zlab-no-z-server-01.md)
+- Mapa da documentação por níveis (zk): [.docs/INDEX.md](.docs/INDEX.md); consulte com `python3 zk find --q "termo"`.
 - Dúvidas e restos: [.docs/tech-debt.md](.docs/tech-debt.md)
 
 ## Build (WSL)

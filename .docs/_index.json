@@ -1,0 +1,873 @@
+{
+ "format": "zk-index/1",
+ "generator": "zk 0.1.0",
+ "root": "z-lab",
+ "docs_dir": ".docs",
+ "budgets": {"index_bytes": 4096, "doc_bytes": 12288, "section_bytes": 6144},
+ "count": 22,
+ "tokens_total": 21640,
+ "tags": {
+  "and": ["z-lab.flicker-and-daily-backup"],
+  "backup": ["z-lab.backup-data.spec", "z-lab.flicker-and-daily-backup"],
+  "catalog": ["z-lab.catalog-store.spec"],
+  "daily": ["z-lab.flicker-and-daily-backup"],
+  "data": ["z-lab.backup-data.spec"],
+  "debt": ["z-lab.tech-debt"],
+  "decision": ["z-lab.stack-2026-decision", "z-lab.stack-2026-decision-1", "z-lab.stack-2026-decision-2", "z-lab.stack-2026-decision-3"],
+  "docker": ["z-lab.docker-ops.spec"],
+  "exit": ["z-lab.exit-shutdown.spec"],
+  "expose": ["z-lab.lan-expose.spec"],
+  "flicker": ["z-lab.flicker-and-daily-backup"],
+  "lan": ["z-lab.lan-expose.spec"],
+  "mapa": ["z-lab"],
+  "no": ["z-lab.zlab-no-z-server-01", "z-lab.zlab-no-z-server-01-1", "z-lab.zlab-no-z-server-01-2", "z-lab.zlab-no-z-server-01-3"],
+  "notify": ["z-lab.status-notify.spec"],
+  "ops": ["z-lab.docker-ops.spec"],
+  "panel": ["z-lab.tray-panel-ui.spec"],
+  "requirements": ["z-lab.requirements"],
+  "server": ["z-lab.zlab-no-z-server-01", "z-lab.zlab-no-z-server-01-1", "z-lab.zlab-no-z-server-01-2", "z-lab.zlab-no-z-server-01-3"],
+  "shutdown": ["z-lab.exit-shutdown.spec"],
+  "spec": ["z-lab.backup-data.spec", "z-lab.catalog-store.spec", "z-lab.docker-ops.spec", "z-lab.exit-shutdown.spec", "z-lab.lan-expose.spec", "z-lab.status-notify.spec", "z-lab.tray-panel-ui.spec"],
+  "stack": ["z-lab.stack-2026-decision", "z-lab.stack-2026-decision-1", "z-lab.stack-2026-decision-2", "z-lab.stack-2026-decision-3"],
+  "status": ["z-lab.status-notify.spec"],
+  "store": ["z-lab.catalog-store.spec"],
+  "tech": ["z-lab.tech-debt"],
+  "technologies": ["z-lab.technologies"],
+  "todo": ["z-lab.todo"],
+  "tray": ["z-lab.tray-panel-ui.spec"],
+  "ui": ["z-lab.tray-panel-ui.spec", "z-lab.ui-ux"],
+  "ux": ["z-lab.ui-ux"],
+  "z": ["z-lab.zlab-no-z-server-01", "z-lab.zlab-no-z-server-01-1", "z-lab.zlab-no-z-server-01-2", "z-lab.zlab-no-z-server-01-3"],
+  "z-lab": [
+   "z-lab",
+   "z-lab.backup-data.spec",
+   "z-lab.catalog-store.spec",
+   "z-lab.docker-ops.spec",
+   "z-lab.exit-shutdown.spec",
+   "z-lab.flicker-and-daily-backup",
+   "z-lab.lan-expose.spec",
+   "z-lab.requirements",
+   "z-lab.stack-2026-decision",
+   "z-lab.stack-2026-decision-1",
+   "z-lab.stack-2026-decision-2",
+   "z-lab.stack-2026-decision-3",
+   "z-lab.status-notify.spec",
+   "z-lab.tech-debt",
+   "z-lab.technologies",
+   "z-lab.todo",
+   "z-lab.tray-panel-ui.spec",
+   "z-lab.ui-ux",
+   "z-lab.zlab-no-z-server-01",
+   "z-lab.zlab-no-z-server-01-1",
+   "z-lab.zlab-no-z-server-01-2",
+   "z-lab.zlab-no-z-server-01-3"
+  ],
+  "zlab": ["z-lab.zlab-no-z-server-01", "z-lab.zlab-no-z-server-01-1", "z-lab.zlab-no-z-server-01-2", "z-lab.zlab-no-z-server-01-3"]
+ },
+ "docs": [
+  {
+   "id": "z-lab",
+   "path": ".docs/INDEX.md",
+   "title": "z-lab: mapa da documentação",
+   "summary": "Raiz da documentação do z-lab: requisitos, tecnologias, UI/UX, specs dos módulos do app de bandeja e plano de backup. Comece aqui.",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "mapa",
+    "z-lab"
+   ],
+   "parent": null,
+   "children": [
+    "z-lab.flicker-and-daily-backup",
+    "z-lab.stack-2026-decision",
+    "z-lab.zlab-no-z-server-01",
+    "z-lab.requirements",
+    "z-lab.backup-data.spec",
+    "z-lab.catalog-store.spec",
+    "z-lab.docker-ops.spec",
+    "z-lab.exit-shutdown.spec",
+    "z-lab.lan-expose.spec",
+    "z-lab.status-notify.spec",
+    "z-lab.tray-panel-ui.spec",
+    "z-lab.tech-debt",
+    "z-lab.technologies",
+    "z-lab.todo",
+    "z-lab.ui-ux"
+   ],
+   "updated": "2026-12-12",
+   "bytes": 2392,
+   "tokens": 684,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 597,
+     "summary": "Documentação do z-lab, o app de bandeja que opera o ambiente Docker e o WSL. Os requisitos e as specs dos módulos estão…"
+    }
+   ]
+  },
+  {
+   "id": "z-lab.backup-data.spec",
+   "path": ".docs/specs/backup-data.spec.md",
+   "title": "Spec: backup-data",
+   "summary": "Slug: backup-data Title: Retired from the exe — technical debt Priority: Not in 2.0 Sources:",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "backup",
+    "data",
+    "spec"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 992,
+   "tokens": 284,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 48, "summary": "Slug: backup-data"},
+    {
+     "anchor": "goal",
+     "title": "Goal",
+     "level": 2,
+     "tokens": 40,
+     "summary": "Click backup and the daily job are not part of the z-server-01 monitor. Volume copy from WSL Docker is not invoked by P…"
+    },
+    {"anchor": "in-scope", "title": "In scope", "level": 2, "tokens": 12, "summary": "Nothing in the running app."},
+    {
+     "anchor": "out-of-scope-debt",
+     "title": "Out of scope (debt)",
+     "level": 2,
+     "tokens": 72,
+     "summary": "Copying 9router-data, omniroute-data, and mausbot-data off the server into a folder the operator picks. The old BackupS…"
+    },
+    {"anchor": "acceptance", "title": "Acceptance", "level": 2, "tokens": 31, "summary": "[ ] The panel has no backup button and no daily scheduler"}
+   ]
+  },
+  {
+   "id": "z-lab.catalog-store.spec",
+   "path": ".docs/specs/catalog-store.spec.md",
+   "title": "Spec: catalog-store",
+   "summary": "Slug: catalog-store Title: Closed service list in code; poll settings in AppData Priority: Must Sources: SPEC-ZLAB 2.0 ·",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "catalog",
+    "store",
+    "spec"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 1246,
+   "tokens": 356,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 50, "summary": "Slug: catalog-store"},
+    {
+     "anchor": "goal",
+     "title": "Goal",
+     "level": 2,
+     "tokens": 47,
+     "summary": "The monitor does not invent a seventh service from JSON. %AppData%\\ZLab\\settings.json stores pollSeconds (default 8) an…"
+    },
+    {"anchor": "in-scope", "title": "In scope", "level": 2, "tokens": 94, "summary": "Item Behavior"},
+    {"anchor": "out-of-scope", "title": "Out of scope", "level": 2, "tokens": 32, "summary": "Ativar/Desativar, templates (postgres, redis, …), reading %AppData%\\ZLab\\services.json."},
+    {"anchor": "acceptance", "title": "Acceptance", "level": 2, "tokens": 42, "summary": "[ ] A name outside the six throws from RemoteCommands.Require"}
+   ]
+  },
+  {
+   "id": "z-lab.docker-ops.spec",
+   "path": ".docs/specs/docker-ops.spec.md",
+   "title": "Spec: docker-ops",
+   "summary": "Slug: docker-ops Title: Closed Compose commands on z-server-01 over SSH Priority: Must Depends on: catalog-store Sources: SPEC-ZLAB 2.0 · FR-OPS-01–04 ·",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "docker",
+    "ops",
+    "spec"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 1564,
+   "tokens": 447,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 61, "summary": "Slug: docker-ops"},
+    {"anchor": "goal", "title": "Goal", "level": 2, "tokens": 35, "summary": "Each button runs one prebuilt sudo -n command. Update is two commands. The WSL Docker CLI is not the engine."},
+    {"anchor": "in-scope", "title": "In scope", "level": 2, "tokens": 171, "summary": "Action Command"},
+    {"anchor": "out-of-scope", "title": "Out of scope", "level": 2, "tokens": 32, "summary": "docker run on WSL, restart of a single container, down, rm, prune, exec, portproxy."},
+    {"anchor": "acceptance", "title": "Acceptance", "level": 2, "tokens": 50, "summary": "[ ] RemoteCommandCatalogTests locks the argv, including rejection of unknown names"}
+   ]
+  },
+  {
+   "id": "z-lab.exit-shutdown.spec",
+   "path": ".docs/specs/exit-shutdown.spec.md",
+   "title": "Spec: exit-shutdown",
+   "summary": "Slug: exit-shutdown Title: Leave the server running; confirm power buttons Priority: Must Sources: FR-PWR-02 ·",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "exit",
+    "shutdown",
+    "spec"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 1384,
+   "tokens": 396,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 46, "summary": "Slug: exit-shutdown"},
+    {
+     "anchor": "goal",
+     "title": "Goal",
+     "level": 2,
+     "tokens": 49,
+     "summary": "Sair confirms and exits the process without docker compose stop. Desligar and Reiniciar are separate buttons with the c…"
+    },
+    {"anchor": "in-scope", "title": "In scope", "level": 2, "tokens": 140, "summary": "Action Effect"},
+    {"anchor": "out-of-scope", "title": "Out of scope", "level": 2, "tokens": 31, "summary": "Stop-all on exit. Fail-closed “keep the app open because a container did not stop”."},
+    {"anchor": "acceptance", "title": "Acceptance", "level": 2, "tokens": 42, "summary": "[ ] TrayApp.ExitConfirmText does not mention stopping services"}
+   ]
+  },
+  {
+   "id": "z-lab.flicker-and-daily-backup",
+   "path": ".docs/plans/flicker-and-daily-backup.md",
+   "title": "Plano: anti-flicker + backup diário + status na tray",
+   "summary": "Status: aguardando confirmação para implementar Overview: Eliminar o piscar da UI atualizando cards in-place no poll; backup automático diário com sobrescrita do slot auto/; backups manuais",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "flicker",
+    "and",
+    "daily",
+    "backup"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-01",
+   "bytes": 5429,
+   "tokens": 1552,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 88, "summary": "Status: aguardando confirmação para implementar"},
+    {
+     "anchor": "decisões-fechadas",
+     "title": "Decisões fechadas",
+     "level": 2,
+     "tokens": 234,
+     "summary": "Flicker: poll/status só atualiza labels in-place; RebuildUi só quando a lista enabled/disabled muda (Ativar/Desativar/R…"
+    },
+    {
+     "anchor": "1-anti-flicker-srczlabmainformcs",
+     "title": "1. Anti-flicker (`src/ZLab/MainForm.cs`)",
+     "level": 2,
+     "tokens": 246,
+     "summary": "Problema: OnSnapshot / RefreshStatusesAsync / RequestRefresh chamam RebuildUi() → Controls.Clear() + recria cards."
+    },
+    {
+     "anchor": "2-status-na-tray-srczlabtrayappcs",
+     "title": "2. Status na tray (`src/ZLab/TrayApp.cs`)",
+     "level": 2,
+     "tokens": 286,
+     "summary": "Hoje: RebuildMenu() cria submenu só com o DisplayName e ações (Iniciar/Parar/…), sem status."
+    },
+    {"anchor": "3-backup-diário-sobrescrevendo-slot-auto", "title": "3. Backup diário sobrescrevendo slot auto", "level": 2, "tokens": 330, "summary": ""},
+    {"anchor": "layout-em-disco", "title": "Layout em disco", "level": 3, "tokens": 91, "summary": "Sob settings.backupFolder:"},
+    {"anchor": "settings-json", "title": "Settings (JSON)", "level": 3, "tokens": 56, "summary": "Em settings + seed em config/services.default.json:"},
+    {
+     "anchor": "serviço-scheduledbackupservice-zlabcore",
+     "title": "Serviço: `ScheduledBackupService` (ZLab.Core)",
+     "level": 3,
+     "tokens": 130,
+     "summary": "Loop em background enquanto o app está vivo."
+    },
+    {"anchor": "manual", "title": "Manual", "level": 3, "tokens": 42, "summary": "Diálogo “Nome do backup” (vazio = stamp; senão {id}_{nome} sanitizado)."},
+    {"anchor": "4-docs", "title": "4. Docs", "level": 2, "tokens": 66, "summary": "Atualizar docs/SPEC-ZLAB.md §6.5 (agendamento) e §7.2 (tray com status sob o nome)."},
+    {"anchor": "5-testes--publish", "title": "5. Testes + publish", "level": 2, "tokens": 81, "summary": "Naming: auto/{id} vs stamp/custom."},
+    {"anchor": "todos", "title": "Todos", "level": 2, "tokens": 88, "summary": "MainForm: ApplyStatuses in-place; RebuildUi só em mudança de catálogo"}
+   ]
+  },
+  {
+   "id": "z-lab.lan-expose.spec",
+   "path": ".docs/specs/lan-expose.spec.md",
+   "title": "Spec: lan-expose",
+   "summary": "Slug: lan-expose Title: LAN URLs on the server; no portproxy Priority: Must for the two open buttons; portproxy retired Sources:",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "lan",
+    "expose",
+    "spec"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 1091,
+   "tokens": 312,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 51, "summary": "Slug: lan-expose"},
+    {
+     "anchor": "goal",
+     "title": "Goal",
+     "level": 2,
+     "tokens": 66,
+     "summary": "9Router opens http://192.168.2.37:20128. OmniRoute opens http://192.168.2.37:20129. MausBot has no LAN URL. The three h…"
+    },
+    {"anchor": "in-scope", "title": "In scope", "level": 2, "tokens": 21, "summary": "Process.Start on the two HTTP URLs when the card is up."},
+    {
+     "anchor": "out-of-scope",
+     "title": "Out of scope",
+     "level": 2,
+     "tokens": 48,
+     "summary": "netsh interface portproxy, firewall rules, WSL IP discovery. Those leftovers are removed only when the operator runs sc…"
+    },
+    {"anchor": "acceptance", "title": "Acceptance", "level": 2, "tokens": 37, "summary": "[ ] Abrir is hidden on MausBot and on the three Tailscale cards"}
+   ]
+  },
+  {
+   "id": "z-lab.requirements",
+   "path": ".docs/requirements.md",
+   "title": "Requirements: Z-Lab 2.0",
+   "summary": "Status: Alinhado ao monitor do z-server-01 Authority: docs/SPEC-ZLAB.md 2.0 Runtime: %AppData%/ZLab/settings.json (pollSeconds, logTailLines) Language of UI: Portuguese",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "requirements"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 3931,
+   "tokens": 1124,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 105, "summary": "Status: Alinhado ao monitor do z-server-01"},
+    {"anchor": "1-scope", "title": "1. Scope", "level": 2, "tokens": 195, "summary": "Tray + panel that operates the six Compose services on 192.168.2.37."},
+    {"anchor": "2-functional-requirements", "title": "2. Functional requirements", "level": 2, "tokens": 605, "summary": "ID Requirement Priority"},
+    {
+     "anchor": "3-acceptance-operator-still-manual",
+     "title": "3. Acceptance (operator, still manual)",
+     "level": 2,
+     "tokens": 116,
+     "summary": "[ ] Login with password against z-server-01, with the host key already known."
+    }
+   ]
+  },
+  {
+   "id": "z-lab.stack-2026-decision",
+   "path": ".docs/plans/stack-2026-decision.md",
+   "title": "Roteiro de decisão: pilha 2026 vs Z-Lab",
+   "summary": "Status: registro de decisão (sem implementação) Autoridade de produto: docs/SPEC-ZLAB.md (../../docs/SPEC-ZLAB.md) v0.5 — este arquivo não a substitui Contexto: pôster “The Full System",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "stack",
+    "decision"
+   ],
+   "parent": "z-lab",
+   "children": ["z-lab.stack-2026-decision-1", "z-lab.stack-2026-decision-2", "z-lab.stack-2026-decision-3"],
+   "updated": "2026-10-16",
+   "bytes": 1591,
+   "tokens": 455,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 159, "summary": "Status: registro de decisão (sem implementação)"},
+    {"anchor": "partes", "title": "Partes", "level": 2, "tokens": 173, "summary": "Parte Quando ler"}
+   ]
+  },
+  {
+   "id": "z-lab.stack-2026-decision-1",
+   "path": ".docs/plans/stack-2026-decision-1.md",
+   "title": "Roteiro de decisão: pilha 2026 vs Z-Lab (parte 1)",
+   "summary": "Parte 1 de Roteiro de decisão: pilha 2026 vs Z-Lab: 1. Dois sujeitos; 2. Vocabulário; 3. Clients e interfaces; 4. Edge, DNS e tráfego.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "stack",
+    "decision"
+   ],
+   "parent": "z-lab.stack-2026-decision",
+   "children": [],
+   "updated": "2026-10-16",
+   "bytes": 7667,
+   "tokens": 2191,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 70,
+     "summary": "Parte 1 de 3 de Roteiro de decisão: pilha 2026 vs Z-Lab. Seções: 1. Dois sujeitos; 2. Vocabulário; 3. Clients e interfa…"
+    },
+    {"anchor": "1-dois-sujeitos", "title": "1. Dois sujeitos", "level": 2, "tokens": 277, "summary": "O pôster descreve um produto distribuído. Este repositório tem dois sujeitos:"},
+    {"anchor": "2-vocabulário", "title": "2. Vocabulário", "level": 2, "tokens": 219, "summary": "Adotar — já é o caminho, ou entra como regra operacional sem feature nova de produto."},
+    {"anchor": "3-clients-e-interfaces", "title": "3. Clients e interfaces", "level": 2, "tokens": 298, "summary": "Pôster: React, Next.js, Flutter, Swift, Kotlin, React Native."},
+    {"anchor": "4-edge-dns-e-tráfego", "title": "4. Edge, DNS e tráfego", "level": 2, "tokens": 455, "summary": "Pôster: Cloudflare, AWS Route 53, NGINX, Envoy, AWS CloudFront, HAProxy."},
+    {"anchor": "5-apis-e-service-layer", "title": "5. APIs e service layer", "level": 2, "tokens": 344, "summary": "Pôster: REST, GraphQL, gRPC, Kong, Apigee, AWS API Gateway."},
+    {"anchor": "6-messaging-e-workflows", "title": "6. Messaging e workflows", "level": 2, "tokens": 411, "summary": "Pôster: Apache Kafka, RabbitMQ, Amazon SQS, NATS, Temporal, Apache Pulsar."}
+   ]
+  },
+  {
+   "id": "z-lab.stack-2026-decision-2",
+   "path": ".docs/plans/stack-2026-decision-2.md",
+   "title": "Roteiro de decisão: pilha 2026 vs Z-Lab (parte 2)",
+   "summary": "Parte 2 de Roteiro de decisão: pilha 2026 vs Z-Lab: 7. Data, storage e cache; 8. Search, vector e retrieval; 9. AI, RAG e agents; 10. Evaluation, compute e deployment.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "stack",
+    "decision"
+   ],
+   "parent": "z-lab.stack-2026-decision",
+   "children": [],
+   "updated": "2026-10-16",
+   "bytes": 6392,
+   "tokens": 1827,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 64,
+     "summary": "Parte 2 de 3 de Roteiro de decisão: pilha 2026 vs Z-Lab. Seções: 7. Data, storage e cache; 8. Search, vector e retrieva…"
+    },
+    {"anchor": "7-data-storage-e-cache", "title": "7. Data, storage e cache", "level": 2, "tokens": 421, "summary": "Pôster: PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, Amazon S3."},
+    {
+     "anchor": "8-search-vector-e-retrieval",
+     "title": "8. Search, vector e retrieval",
+     "level": 2,
+     "tokens": 282,
+     "summary": "Pôster: Elasticsearch, OpenSearch, Milvus, Pinecone, Weaviate, pgvector."
+    },
+    {"anchor": "9-ai-rag-e-agents", "title": "9. AI, RAG e agents", "level": 2, "tokens": 441, "summary": "Pôster: OpenAI, Claude, Gemini, LangGraph, LlamaIndex, MCP."},
+    {
+     "anchor": "10-evaluation-compute-e-deployment",
+     "title": "10. Evaluation, compute e deployment",
+     "level": 2,
+     "tokens": 490,
+     "summary": "Pôster: AWS Lambda, Kubernetes, GitHub Actions, Docker, Google Cloud Run, Terraform. A faixa também nomeia “Evaluation”."
+    }
+   ]
+  },
+  {
+   "id": "z-lab.stack-2026-decision-3",
+   "path": ".docs/plans/stack-2026-decision-3.md",
+   "title": "Roteiro de decisão: pilha 2026 vs Z-Lab (parte 3)",
+   "summary": "Parte 3 de Roteiro de decisão: pilha 2026 vs Z-Lab: 11. Security e observability; 12. Matriz; 13. O que este registro não faz.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "stack",
+    "decision"
+   ],
+   "parent": "z-lab.stack-2026-decision",
+   "children": [],
+   "updated": "2026-10-16",
+   "bytes": 5386,
+   "tokens": 1539,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 53,
+     "summary": "Parte 3 de 3 de Roteiro de decisão: pilha 2026 vs Z-Lab. Seções: 11. Security e observability; 12. Matriz; 13. O que es…"
+    },
+    {
+     "anchor": "11-security-e-observability",
+     "title": "11. Security e observability",
+     "level": 2,
+     "tokens": 518,
+     "summary": "Pôster: OAuth 2.0, OpenID Connect, Prometheus, Grafana, Datadog, HashiCorp Vault, OpenTelemetry."
+    },
+    {"anchor": "12-matriz", "title": "12. Matriz", "level": 2, "tokens": 638, "summary": "Camada Operador Lab Gatilho que reabre o adiar"},
+    {
+     "anchor": "13-o-que-este-registro-não-faz",
+     "title": "13. O que este registro não faz",
+     "level": 2,
+     "tokens": 215,
+     "summary": "Não altera .docs/todo.md. Os sete slugs da V1 seguem o critério de pronto que já está lá."
+    }
+   ]
+  },
+  {
+   "id": "z-lab.status-notify.spec",
+   "path": ".docs/specs/status-notify.spec.md",
+   "title": "Spec: status-notify",
+   "summary": "Slug: status-notify Title: Poll plus transition balloons Priority: Must Depends on: docker-ops, tray-panel-ui Sources:",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "status",
+    "notify",
+    "spec"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 1166,
+   "tokens": 334,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 52, "summary": "Slug: status-notify"},
+    {"anchor": "goal", "title": "Goal", "level": 2, "tokens": 55, "summary": "On each pollSeconds tick, read host commands and ps -a --format json for the six services. Balloon only when a service…"},
+    {"anchor": "in-scope", "title": "In scope", "level": 2, "tokens": 67, "summary": "Event Balloon"},
+    {"anchor": "out-of-scope", "title": "Out of scope", "level": 2, "tokens": 25, "summary": "HTTP/TCP health, Prometheus, stats on every tick (Uso is a button)."},
+    {"anchor": "acceptance", "title": "Acceptance", "level": 2, "tokens": 44, "summary": "[ ] StatusTransitionDetector still suppresses the first sample"}
+   ]
+  },
+  {
+   "id": "z-lab.tech-debt",
+   "path": ".docs/tech-debt.md",
+   "title": "Z-Lab — Débito e dúvidas",
+   "summary": "A suíte dotnet test ZLab.sln -c Release no SDK do WSL passou (109 testes), inclusive a igualdade entre FormatSudoersDocument e z-server-01/zlab/sudoers-zlab-monitor.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "tech",
+    "debt"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 4593,
+   "tokens": 1313,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 75,
+     "summary": "A suíte dotnet test ZLab.sln -c Release no SDK do WSL passou (109 testes), inclusive a igualdade entre FormatSudoersDoc…"
+    },
+    {
+     "anchor": "inconsistente-com-o-contrato-de-propósito-ou-por-resto-de-código",
+     "title": "Inconsistente com o contrato, de propósito ou por resto de código",
+     "level": 2,
+     "tokens": 362,
+     "summary": "Classes V1 ainda entram no ZLab.Core. DockerCli, ContainerService, backup, LanExposeHelper, NineRouterTunnelHelper, Tai…"
+    },
+    {
+     "anchor": "dúvidas-ainda-abertas",
+     "title": "Dúvidas ainda abertas",
+     "level": 2,
+     "tokens": 630,
+     "summary": "sshd aceita senha? O README do z-server-01 documenta o login humano pela chave. Se PasswordAuthentication estiver desli…"
+    },
+    {"anchor": "cobertura", "title": "Cobertura", "level": 2, "tokens": 142, "summary": "Área Teste automático Manual"}
+   ]
+  },
+  {
+   "id": "z-lab.technologies",
+   "path": ".docs/technologies.md",
+   "title": "Technologies: Z-Lab 2.0",
+   "summary": "Authority: docs/SPEC-ZLAB.md Product: ZLab.exe — WinForms tray that monitors z-server-01 over SSH.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "technologies"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 2972,
+   "tokens": 850,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 44, "summary": "Authority: docs/SPEC-ZLAB.md"},
+    {"anchor": "1-stack", "title": "1. Stack", "level": 2, "tokens": 307, "summary": "Decision Choice"},
+    {"anchor": "2-layout", "title": "2. Layout", "level": 2, "tokens": 183, "summary": "src/ZLab.Core/Services/RemoteCommands.cs closed argv"},
+    {"anchor": "3-security", "title": "3. Security", "level": 2, "tokens": 148, "summary": "Password buffer cleared on session end. SSH.NET keeps its own copy until the client is disposed."},
+    {
+     "anchor": "4-v1-code-still-compiled",
+     "title": "4. V1 code still compiled",
+     "level": 2,
+     "tokens": 84,
+     "summary": "DockerCli, ContainerService, backup, LanExposeHelper, NineRouterTunnelHelper, and TailscaleAuthKeyCheck remain in ZLab.…"
+    }
+   ]
+  },
+  {
+   "id": "z-lab.todo",
+   "path": ".docs/todo.md",
+   "title": "Z-Lab 2.0 — Todo",
+   "summary": "Authority: docs/SPEC-ZLAB.md Debt and open questions:",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "todo"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 1669,
+   "tokens": 477,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 38, "summary": "Authority: docs/SPEC-ZLAB.md"},
+    {"anchor": "in-the-exe", "title": "In the exe", "level": 2, "tokens": 115, "summary": "[x] Closed command catalog (RemoteCommands) and unit tests"},
+    {
+     "anchor": "operator-not-run-by-the-agent",
+     "title": "Operator, not run by the agent",
+     "level": 2,
+     "tokens": 219,
+     "summary": "[ ] Confirm sshd accepts password for melchior (zlab/aplicar-sudoers.sh prints the check)"
+    },
+    {"anchor": "debt", "title": "Debt", "level": 2, "tokens": 42, "summary": "[ ] Backup of server volumes (click and daily) — not in this version"}
+   ]
+  },
+  {
+   "id": "z-lab.tray-panel-ui.spec",
+   "path": ".docs/specs/tray-panel-ui.spec.md",
+   "title": "Spec: tray-panel-ui",
+   "summary": "Slug: tray-panel-ui Title: Tray, six cards, host strip, PT-BR Priority: Must Depends on: docker-ops Sources: SPEC-ZLAB 2.0 ·",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "tray",
+    "panel",
+    "ui",
+    "spec"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 1301,
+   "tokens": 372,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 56, "summary": "Slug: tray-panel-ui"},
+    {"anchor": "goal", "title": "Goal", "level": 2, "tokens": 32, "summary": "Tray-resident Z-Lab. Double-click opens the panel. Closing the panel does not exit. Icon z-lab.ico."},
+    {"anchor": "in-scope", "title": "In scope", "level": 2, "tokens": 128, "summary": "Surface Behavior"},
+    {"anchor": "out-of-scope", "title": "Out of scope", "level": 2, "tokens": 30, "summary": "Disabled-template catalog, backup toolbar, Expor LAN, Tunnel, mode label wsl docker."},
+    {"anchor": "acceptance", "title": "Acceptance", "level": 2, "tokens": 32, "summary": "[ ] Layout matches ui-ux.md"}
+   ]
+  },
+  {
+   "id": "z-lab.ui-ux",
+   "path": ".docs/ui-ux.md",
+   "title": "UI / UX — Z-Lab 2.0",
+   "summary": "Authority: docs/SPEC-ZLAB.md UI stack: .NET 8 WinForms · PT-BR · icon",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "ui",
+    "ux"
+   ],
+   "parent": "z-lab",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 2319,
+   "tokens": 663,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 68, "summary": "Authority: docs/SPEC-ZLAB.md"},
+    {"anchor": "1-hierarchy", "title": "1. Hierarchy", "level": 2, "tokens": 296, "summary": "┌─ Z-Lab ─────────────────────────────────────────────┐"},
+    {"anchor": "2-cards", "title": "2. Cards", "level": 2, "tokens": 126, "summary": "Status Verbs enabled (when a session is open)"},
+    {
+     "anchor": "3-tone",
+     "title": "3. Tone",
+     "level": 2,
+     "tokens": 56,
+     "summary": "PT-BR, short verbs, no sound pack. Tray tooltip summarizes the six statuses. Balloons only for caiu / subiu. Busy state…"
+    },
+    {
+     "anchor": "4-what-left-the-panel",
+     "title": "4. What left the panel",
+     "level": 2,
+     "tokens": 47,
+     "summary": "Backup folder, catalog of disabled templates, Expor LAN, Tunnel, hosts editor, engine mode wsl docker, and “parar tudo…"
+    }
+   ]
+  },
+  {
+   "id": "z-lab.zlab-no-z-server-01",
+   "path": ".docs/plans/zlab-no-z-server-01.md",
+   "title": "Z-Lab 2.0: monitor do z-server-01",
+   "summary": "Status: plano do monitor (sem implementação) Exe: ZLab.exe, WinForms, .NET 8, neste repositório — .docs/technologies.md §1 Máquina: z-server-01 (../../../z-server-01/README.md) — Ubuntu,",
+   "kind": "index",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "zlab",
+    "no",
+    "z",
+    "server"
+   ],
+   "parent": "z-lab",
+   "children": ["z-lab.zlab-no-z-server-01-1", "z-lab.zlab-no-z-server-01-2", "z-lab.zlab-no-z-server-01-3"],
+   "updated": "2026-10-19",
+   "bytes": 2370,
+   "tokens": 678,
+   "sections": [
+    {"anchor": "contexto", "title": "Contexto", "level": 2, "tokens": 308, "summary": "Status: plano do monitor (sem implementação)"},
+    {"anchor": "detalhes", "title": "Detalhes", "level": 2, "tokens": 72, "summary": "flowchart LR"},
+    {"anchor": "partes", "title": "Partes", "level": 2, "tokens": 177, "summary": "Parte Quando ler"}
+   ]
+  },
+  {
+   "id": "z-lab.zlab-no-z-server-01-1",
+   "path": ".docs/plans/zlab-no-z-server-01-1.md",
+   "title": "Z-Lab 2.0: monitor do z-server-01 (parte 1)",
+   "summary": "Parte 1 de Z-Lab 2.0: monitor do z-server-01: Detalhes; 1. Dois lugares; 2. Login, sempre com usuário e senha.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "zlab",
+    "no",
+    "z",
+    "server"
+   ],
+   "parent": "z-lab.zlab-no-z-server-01",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 4376,
+   "tokens": 1251,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 48,
+     "summary": "Parte 1 de 3 de Z-Lab 2.0: monitor do z-server-01. Seções: Detalhes; 1. Dois lugares; 2. Login, sempre com usuário e se…"
+    },
+    {"anchor": "detalhes", "title": "Detalhes", "level": 2, "tokens": 72, "summary": "flowchart LR"},
+    {
+     "anchor": "1-dois-lugares",
+     "title": "1. Dois lugares",
+     "level": 2,
+     "tokens": 567,
+     "summary": "Hoje o ZLab.exe fala com wsl docker em DockerCli.cs (../../src/ZLab.Core/Services/DockerCli.cs). O catálogo em config/s…"
+    },
+    {
+     "anchor": "2-login-sempre-com-usuário-e-senha",
+     "title": "2. Login, sempre com usuário e senha",
+     "level": 2,
+     "tokens": 455,
+     "summary": "Cada sessão pede usuário e senha. A chave SSH sozinha não abre o monitor. A chave C:\\Users\\htzc\\.ssh\\id_ed25519_zserver…"
+    }
+   ]
+  },
+  {
+   "id": "z-lab.zlab-no-z-server-01-2",
+   "path": ".docs/plans/zlab-no-z-server-01-2.md",
+   "title": "Z-Lab 2.0: monitor do z-server-01 (parte 2)",
+   "summary": "Parte 2 de Z-Lab 2.0: monitor do z-server-01: 3. Lista fechada no sudoers; 4. Acesso sem caixa de comando livre; 5. Observabilidade do servidor; 6. Gestão dos containers do Compose.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "zlab",
+    "no",
+    "z",
+    "server"
+   ],
+   "parent": "z-lab.zlab-no-z-server-01",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 7903,
+   "tokens": 2258,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 68,
+     "summary": "Parte 2 de 3 de Z-Lab 2.0: monitor do z-server-01. Seções: 3. Lista fechada no sudoers; 4. Acesso sem caixa de comando…"
+    },
+    {
+     "anchor": "3-lista-fechada-no-sudoers",
+     "title": "3. Lista fechada no sudoers",
+     "level": 2,
+     "tokens": 1117,
+     "summary": "Observar a máquina, controlar os serviços do Compose e criar um container que já está no arquivo cabem no perfil. Apaga…"
+    },
+    {"anchor": "4-acesso-sem-caixa-de-comando-livre", "title": "4. Acesso sem caixa de comando livre", "level": 2, "tokens": 228, "summary": "A pessoa aperta botão. Não digita shell."},
+    {
+     "anchor": "5-observabilidade-do-servidor",
+     "title": "5. Observabilidade do servidor",
+     "level": 2,
+     "tokens": 316,
+     "summary": "O painel lê a máquina no intervalo que o operador já usa (pollSeconds, padrão 8, em settings do catálogo). Cada tick é…"
+    },
+    {
+     "anchor": "6-gestão-dos-containers-do-compose",
+     "title": "6. Gestão dos containers do Compose",
+     "level": 2,
+     "tokens": 401,
+     "summary": "A pasta de trabalho remota é /opt/zlab. O -f e o --project-directory vão em todo argv, para o comando não depender do d…"
+    }
+   ]
+  },
+  {
+   "id": "z-lab.zlab-no-z-server-01-3",
+   "path": ".docs/plans/zlab-no-z-server-01-3.md",
+   "title": "Z-Lab 2.0: monitor do z-server-01 (parte 3)",
+   "summary": "Parte 3 de Z-Lab 2.0: monitor do z-server-01: 7. Perfil tailnet, LAN e nomes HTTPS; 8. Ligar pela rede; 9. Desligar ou reiniciar; 10. O que sai do WSL.",
+   "kind": "reference",
+   "status": "stable",
+   "tags": [
+    "z-lab",
+    "zlab",
+    "no",
+    "z",
+    "server"
+   ],
+   "parent": "z-lab.zlab-no-z-server-01",
+   "children": [],
+   "updated": "2026-10-19",
+   "bytes": 7967,
+   "tokens": 2277,
+   "sections": [
+    {
+     "anchor": "contexto",
+     "title": "Contexto",
+     "level": 2,
+     "tokens": 68,
+     "summary": "Parte 3 de 3 de Z-Lab 2.0: monitor do z-server-01. Seções: 7. Perfil tailnet, LAN e nomes HTTPS; 8. Ligar pela rede; 9.…"
+    },
+    {
+     "anchor": "7-perfil-tailnet-lan-e-nomes-https",
+     "title": "7. Perfil tailnet, LAN e nomes HTTPS",
+     "level": 2,
+     "tokens": 788,
+     "summary": "Os três nós Tailscale estão no perfil tailnet. Todo verbo Compose deles leva --profile tailnet. Exemplo, nó do 9Router:"
+    },
+    {
+     "anchor": "8-ligar-pela-rede",
+     "title": "8. Ligar pela rede",
+     "level": 2,
+     "tokens": 327,
+     "summary": "O botão Liga repete o pacote mágico de scripts/wake-zserver.ps1 (../../../z-server-01/scripts/wake-zserver.ps1). Não us…"
+    },
+    {
+     "anchor": "9-desligar-ou-reiniciar",
+     "title": "9. Desligar ou reiniciar",
+     "level": 2,
+     "tokens": 257,
+     "summary": "Dois botões. Cada um pede confirmação na tela, com o nome da ação e o hostname, antes de enviar qualquer coisa."
+    },
+    {"anchor": "10-o-que-sai-do-wsl", "title": "10. O que sai do WSL", "level": 2, "tokens": 387, "summary": "Estes serviços passam a ser operados só no z-server-01:"},
+    {
+     "anchor": "11-o-que-este-plano-não-faz",
+     "title": "11. O que este plano não faz",
+     "level": 2,
+     "tokens": 330,
+     "summary": "Não implementa o C# 2.0, não cria formulário, não troca DockerCli e não publica exe."
+    }
+   ]
+  }
+ ]
+}

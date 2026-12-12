@@ -1,4 +1,17 @@
+---
+id: z-lab.technologies
+title: "Technologies: Z-Lab 2.0"
+summary: "Authority: docs/SPEC-ZLAB.md Product: ZLab.exe — WinForms tray that monitors z-server-01 over SSH."
+kind: reference
+tags: [z-lab, technologies]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Technologies: Z-Lab 2.0
+
+## Contexto
 
 **Authority:** [`docs/SPEC-ZLAB.md`](../docs/SPEC-ZLAB.md)  
 **Product:** `ZLab.exe` — WinForms tray that monitors z-server-01 over SSH.

@@ -1,4 +1,17 @@
+---
+id: z-lab.requirements
+title: "Requirements: Z-Lab 2.0"
+summary: "Status: Alinhado ao monitor do z-server-01 Authority: docs/SPEC-ZLAB.md 2.0 Runtime: %AppData%/ZLab/settings.json (pollSeconds, logTailLines) Language of UI: Portuguese"
+kind: reference
+tags: [z-lab, requirements]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Requirements: Z-Lab 2.0
+
+## Contexto
 
 **Status:** Alinhado ao monitor do z-server-01  
 **Authority:** [`docs/SPEC-ZLAB.md`](../docs/SPEC-ZLAB.md) 2.0  

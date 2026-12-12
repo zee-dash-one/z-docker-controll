@@ -1,4 +1,17 @@
+---
+id: z-lab.backup-data.spec
+title: "Spec: backup-data"
+summary: "Slug: backup-data Title: Retired from the exe — technical debt Priority: Not in 2.0 Sources:"
+kind: reference
+tags: [z-lab, backup, data, spec]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Spec: backup-data
+
+## Contexto
 
 **Slug:** `backup-data`  
 **Title:** Retired from the exe — technical debt  

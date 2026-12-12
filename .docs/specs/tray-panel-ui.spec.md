@@ -1,4 +1,17 @@
+---
+id: z-lab.tray-panel-ui.spec
+title: "Spec: tray-panel-ui"
+summary: "Slug: tray-panel-ui Title: Tray, six cards, host strip, PT-BR Priority: Must Depends on: docker-ops Sources: SPEC-ZLAB 2.0 ·"
+kind: reference
+tags: [z-lab, tray, panel, ui, spec]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Spec: tray-panel-ui
+
+## Contexto
 
 **Slug:** `tray-panel-ui`  
 **Title:** Tray, six cards, host strip, PT-BR  

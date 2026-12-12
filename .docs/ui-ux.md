@@ -1,4 +1,17 @@
+---
+id: z-lab.ui-ux
+title: "UI / UX — Z-Lab 2.0"
+summary: "Authority: docs/SPEC-ZLAB.md UI stack: .NET 8 WinForms · PT-BR · icon"
+kind: reference
+tags: [z-lab, ui, ux]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # UI / UX — Z-Lab 2.0
+
+## Contexto
 
 **Authority:** [`docs/SPEC-ZLAB.md`](../docs/SPEC-ZLAB.md)  
 **UI stack:** .NET 8 WinForms · PT-BR · icon `z-lab.ico`

@@ -1,4 +1,17 @@
+---
+id: z-lab.status-notify.spec
+title: "Spec: status-notify"
+summary: "Slug: status-notify Title: Poll plus transition balloons Priority: Must Depends on: docker-ops, tray-panel-ui Sources:"
+kind: reference
+tags: [z-lab, status, notify, spec]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Spec: status-notify
+
+## Contexto
 
 **Slug:** `status-notify`  
 **Title:** Poll plus transition balloons  

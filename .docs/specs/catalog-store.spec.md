@@ -1,4 +1,17 @@
+---
+id: z-lab.catalog-store.spec
+title: "Spec: catalog-store"
+summary: "Slug: catalog-store Title: Closed service list in code; poll settings in AppData Priority: Must Sources: SPEC-ZLAB 2.0 ·"
+kind: reference
+tags: [z-lab, catalog, store, spec]
+status: stable
+updated: 2026-10-19
+parent: z-lab
+---
+
 # Spec: catalog-store
+
+## Contexto
 
 **Slug:** `catalog-store`  
 **Title:** Closed service list in code; poll settings in AppData  

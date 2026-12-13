@@ -10,6 +10,14 @@ Um único container (`nbpitang-wsl-1`) em `Ubuntu-24.04` para o NBPITANG-491 alc
    `{"src": ["tag:winwsl"], "dst": ["tag:zlab", "tag:ninerouter", "tag:mausbot"], "ip": ["*"]}`
    (ou `dst: ["*"]` se preferir).
 
+## Subida automática
+
+O container usa `restart: unless-stopped` e o Docker do Ubuntu já está habilitado no systemd. O que falta no boot é o próprio WSL: ele só acorda quando algum processo chama `wsl.exe`.
+
+A tarefa `ZLab-WslTailscale` faz isso no logon e roda `scripts/start-wsl-tailscale.ps1`. Quando o container está de pé, o Windows alcança `127.0.0.1:1055` (SOCKS) e `127.0.0.1:1056` (HTTP) pelo encaminhamento de localhost do WSL. Não há segundo script de rota nem portproxy.
+
+Programas que falam esses proxies usam a tailnet. O Chrome, o Brave e o Opera não completam o HTTPS por esse caminho. Os painéis do servidor continuam em `http://127.0.0.1:20128`, `:20129` e `:8799` pelo túnel SSH, que é outro processo.
+
 ## Subir
 
 No PowerShell 5, a partir desta pasta (ou com caminho absoluto):
@@ -18,7 +26,7 @@ No PowerShell 5, a partir desta pasta (ou com caminho absoluto):
 Copy-Item .env.example .env
 # edite .env e cole TS_AUTHKEY=...
 
-wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/GIT/ZAPFCOORP/router-ctrl/wsl/tailscale-windows && docker compose up -d'
+wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/git/zapf/tailnet && docker compose up -d'
 ```
 
 ## Testar (Windows)
@@ -29,22 +37,14 @@ curl.exe --socks5 127.0.0.1:1055 https://zlab.mandrill-court.ts.net
 
 Opcional: `9router-serve` ou `mausbot-serve` no mesmo domínio. Use `--socks5-hostname` se o curl local não resolver MagicDNS.
 
-## Opera GX (só a tailnet)
+## Navegador
 
-O Opera GX avalia o script pelo Windows, e esse leitor ignora `SOCKS5`. Por isso o script devolve o proxy HTTP `127.0.0.1:1056` (o mesmo container resolve o nome). `ProxyEnable` continua `0`. O resto do tráfego fica `DIRECT`.
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\GIT\ZAPFCOORP\router-ctrl\scripts\tailnet-pac.ps1
-```
-
-Feche o Opera GX por completo (ícone perto do relógio, Sair) e abra de novo.
-
-Para desfazer: apague `AutoConfigURL` e a tarefa `ZLab-TailnetPac`.
+Use o Edge dedicado pelo `HomeLab.cmd` do repositório `z-server-01` (`scripts/windows/Tutorial-HomeLab.md`). O proxy global do Windows (PAC) foi retirado: com o WSL parado ele deixa o navegador habitual sem abrir nada.
 
 ## Parar
 
 ```powershell
-wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/GIT/ZAPFCOORP/router-ctrl/wsl/tailscale-windows && docker compose down'
+wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/c/git/zapf/tailnet && docker compose down'
 ```
 
 O volume `nbpitang-wsl-tailscale-state` guarda o estado do nó.
